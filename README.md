@@ -1,6 +1,5 @@
 # PhosphoGAT
 
-[简体中文](README.zh-CN.md)
 
 PhosphoGAT predicts whether the central serine, threonine or tyrosine in a 31-residue window is phosphorylated. It combines ESM-2 embeddings and eight physicochemical features on a graph built from Cα coordinates. Two GATv2 layers update residue representations. The classifier combines the central residue with an attention-weighted summary of the window.
 
